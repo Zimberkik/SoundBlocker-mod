@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "soundblocker",
+    "name": "Sound Blocker",
+    "description": "Blocks specific annoying sounds via a user-friendly GUI. Click 'Config' in the mod list to manage sounds.",
+    "version": "3.0",
+    "logoFile": "soundblocker.png",
+    "mcversion": "1.8.9",
+    "authorList": ["Zimberkik"],
+    "credits": "Developed with an AI bro"
+  }
+]

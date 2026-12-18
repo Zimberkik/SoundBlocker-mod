@@ -1,0 +1,9 @@
+{
+  "key.soundblocker.toggle": "Open Sound Blocker Menu",
+  "key.category.soundblocker.main": "Sound Blocker",
+  "soundblocker.config.title": "Sound Blocker Settings",
+  "soundblocker.config.enabled": "Blocker Enabled",
+  "soundblocker.config.add": "Add",
+  "soundblocker.config.clear": "Clear All",
+  "soundblocker.config.hint": "Enter sound ID (e.g. note.pling)"
+}

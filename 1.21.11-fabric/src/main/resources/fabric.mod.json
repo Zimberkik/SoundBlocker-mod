@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "soundblocker",
+  "version": "${version}",
+  "name": "Sound Blocker",
+  "description": "Blocks specified sounds.",
+  "authors": ["Zimberkik"],
+  "environment": "client",
+  "icon":"soundblocker.png",
+  "entrypoints": {
+    "client": ["com.kent.soundblocker.SoundBlockerMod"],
+    "modmenu": ["com.kent.soundblocker.ModMenuIntegration"]
+  },
+  "mixins": ["soundblocker.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.kent.soundblocker.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SoundSystemMixin",
+    "ClientPlayNetworkHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
